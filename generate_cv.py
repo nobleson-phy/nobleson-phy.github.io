@@ -295,7 +295,7 @@ def build_cv():
     pdf.subsection('SKA-Japan Conference, NAOJ Tokyo, Nov 30 -- Dec 1, 2026')
     pdf.bullet('"Heliospheric Tomography from Pulsar Dispersion Measures in the SKA Era" (Poster)')
 
-    pdf.subsection('SKA-Japan Conference, Nagoya University, 2026')
+    pdf.subsection('SKA-Japan Conference, Nagoya University, Apr 1 -- 3, 2026')
     pdf.bullet('"The Indian Pulsar Timing Array: DR2 Noise Analysis" (Poster)')
 
     pdf.subsection('International Pulsar Timing Array (IPTA) 2025')

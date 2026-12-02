@@ -32,7 +32,7 @@ permalink: /talks/
 ### 2026
 - "Heliospheric Tomography from Pulsar Dispersion Measures in the SKA Era", *SKA-Japan Conference 2026*, NAOJ, Tokyo (November 30 -- December 1, 2026)
 
-- "The Indian Pulsar Timing Array: DR2 Noise Analysis", *SKA-Japan Conference 2026*, Nagoya University
+- "The Indian Pulsar Timing Array: DR2 Noise Analysis", *SKA-Japan Conference 2026*, Nagoya University (April 1 -- 3, 2026)
 
 ### 2024
 - "The Indian Pulsar Timing Array: DR2", *SKA-Japan Conference 2024*, NAOJ, Tokyo

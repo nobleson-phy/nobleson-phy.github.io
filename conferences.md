@@ -13,7 +13,7 @@ permalink: /conferences/
   *Poster: "Heliospheric Tomography from Pulsar Dispersion Measures in the SKA Era"*
 
 - **SKA-Japan Conference 2026**
-  Nagoya University, Nagoya
+  Nagoya University, Nagoya, April 1 -- 3, 2026
   *Role: Poster Presenter*
   *Poster: "The Indian Pulsar Timing Array: DR2 Noise Analysis"*
 
