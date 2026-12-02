@@ -144,9 +144,9 @@ def build_cv():
     # ===== RESEARCH POSITIONS =====
     pdf.section_heading('Research Positions')
 
-    pdf.subsection('Research Associate', 'May 2026 -- present')
+    pdf.subsection('Postdoctoral Researcher', 'May 2026 -- present')
     pdf.detail_italic('Kumamoto University, Kumamoto, Japan')
-    pdf.bullet('Computational learner modeling for the miXai learn project')
+    pdf.bullet('Support scientist for SKA')
 
     pdf.subsection('Postdoctoral Researcher', 'Dec 2025 -- Apr 2026')
     pdf.detail_italic('Kumamoto University, Kumamoto, Japan')

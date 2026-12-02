@@ -26,6 +26,7 @@ permalink: /cv/
 
 ### Postdoctoral Researcher
 **Kumamoto University**, Kumamoto, Japan (May 2026 -- present)
+- Support scientist for SKA
 - Research on gravitational wave detection with pulsar timing arrays
 - Single-pulsar noise modeling and Bayesian data analysis
 
