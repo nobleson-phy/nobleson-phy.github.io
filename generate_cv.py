@@ -21,7 +21,7 @@ class AcademicCV(FPDF):
             self.set_font('Helvetica', 'I', 8)
             self.set_text_color(*MED_GRAY)
             self.cell(0, 8, 'Nobleson Kunjappy - Curriculum Vitae', align='R')
-            self.ln(4)
+            self.ln(10)
 
     def footer(self):
         self.set_y(-15)
@@ -177,13 +177,15 @@ def build_cv():
     pdf.detail_italic('BITS Pilani, Hyderabad Campus, India')
     pdf.bullet('Classical Physics laboratory course for undergraduate students (40 hours per semester)')
 
-    pdf.add_page()
+    # Start publications on a fresh page unless we've already overflowed onto one
+    if pdf.get_y() > 60:
+        pdf.add_page()
 
     # ===== PUBLICATIONS =====
     pdf.section_heading('Selected Publications')
     pdf.set_font('Helvetica', 'I', 9)
     pdf.set_text_color(*MED_GRAY)
-    pdf.cell(0, 4.5, 'Full list: ORCID 0000-0003-2715-4504  |  21 peer-reviewed publications', new_x='LMARGIN', new_y='NEXT')
+    pdf.cell(0, 4.5, 'Full list: ORCID 0000-0003-2715-4504  |  23 peer-reviewed publications', new_x='LMARGIN', new_y='NEXT')
     pdf.ln(3)
 
     # First-author papers
@@ -262,11 +264,45 @@ def build_cv():
         'pinta: The uGMRT data processing pipeline for the Indian Pulsar Timing Array',
         'PASA 38, e017 (2021)')
 
+    pdf.pub_entry('[15]', 'H. Tahbildar, K. Vara, M. Surnis, et al.',
+        'The Indian Pulsar Timing Array Data Release 2: III. Search for a Stochastic Gravitational Wave Background',
+        'Phys. Rev. D (accepted, 2026)')
+
+    pdf.pub_entry('[16]', 'J. Jose, M. Chakraborty, N. D. Batra, K. Nobleson, et al.',
+        'Study of pulse jitter characteristics of PSR J1744-1134: Towards high precision pulsar timing with InPTA',
+        'J. High Energy Astrophys. 56, 100765 (2027)')
+
+    # Learning analytics conference papers
+    pdf.ln(1)
+    pdf.set_font('Helvetica', 'B', 10)
+    pdf.set_text_color(*NAVY)
+    pdf.cell(0, 5, 'Conference Papers (Learning Analytics)', new_x='LMARGIN', new_y='NEXT')
+    pdf.ln(2)
+
+    pdf.pub_entry('[17]', 'R. Majumdar, T. Ohkawa, N. Kunjappy, S. P. Prajapati, G. Pothancheri',
+        'Integrating Robots in LA-ReflecT Platform: Designing an Embodied Peer for Electronics Lab',
+        'ICCE 2026 (accepted)')
+
+    pdf.pub_entry('[18]', 'R. Majumdar, G. Pothancheri, S. P. Prajapati, N. Kunjappy, T. Ohkawa',
+        'Leveraging IoT, Robotics and Generative AI to Design an Embodied Peer for the Lab',
+        'T4E 2026 (accepted)')
+
     # ===== TALKS =====
+    if pdf.get_y() > 240:  # avoid orphaned heading at page bottom
+        pdf.add_page()
     pdf.section_heading('Talks & Presentations')
+
+    pdf.subsection('SKA-Japan Conference, NAOJ Tokyo, Nov 30 -- Dec 1, 2026')
+    pdf.bullet('"Heliospheric Tomography from Pulsar Dispersion Measures in the SKA Era" (Poster)')
+
+    pdf.subsection('SKA-Japan Conference, Nagoya University, 2026')
+    pdf.bullet('"The Indian Pulsar Timing Array: DR2 Noise Analysis" (Poster)')
 
     pdf.subsection('International Pulsar Timing Array (IPTA) 2025')
     pdf.bullet('"The Indian Pulsar Timing Array Data Release 2: II. Noise Analysis" (Presenter)')
+
+    pdf.subsection('SKA-Japan Conference, NAOJ Tokyo, 2024')
+    pdf.bullet('"The Indian Pulsar Timing Array: DR2" (Poster)')
 
     pdf.subsection('32nd Meeting of IAGRG, 2022')
     pdf.bullet('"Tidal Deformability of Neutron Stars in R-Squared Gravity" (Presenter)')

@@ -141,6 +141,13 @@ function initPaperList() {
             }, 300);
           }
         });
+
+        // Hide field sections (e.g. Learning Analytics) with no matching papers
+        document.querySelectorAll('.papers-field-section').forEach(section => {
+          const hasMatch = Array.from(section.querySelectorAll('.paper-item'))
+            .some(item => filter === 'all' || item.dataset.type === filter);
+          section.style.display = hasMatch ? '' : 'none';
+        });
       });
     });
   }

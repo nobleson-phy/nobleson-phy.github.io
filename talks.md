@@ -26,3 +26,13 @@ permalink: /talks/
 
 ### 2020
 - "Neutron Stars with realistic EoS in f(R) theories of gravity", *Astronomical Society of India 2020*
+
+## Poster Presentations
+
+### 2026
+- "Heliospheric Tomography from Pulsar Dispersion Measures in the SKA Era", *SKA-Japan Conference 2026*, NAOJ, Tokyo (November 30 -- December 1, 2026)
+
+- "The Indian Pulsar Timing Array: DR2 Noise Analysis", *SKA-Japan Conference 2026*, Nagoya University
+
+### 2024
+- "The Indian Pulsar Timing Array: DR2", *SKA-Japan Conference 2024*, NAOJ, Tokyo

@@ -29,13 +29,20 @@ Keywords: Gravitational Waves, Pulsar Timing Arrays, Millisecond Pulsars, Superm
 
 ## Recent News
 
+- **December 2026**: Poster at the SKA-Japan Conference, NAOJ Tokyo (Nov 30 -- Dec 1): "Heliospheric Tomography from Pulsar Dispersion Measures in the SKA Era"
+- **November 2026**: New preprint: Tarafdar et al., "Optimal subbanding to model frequency-dependent pulse profile evolution in narrowband pulsar timing" - [arXiv:2611.38166](https://arxiv.org/abs/2611.38166)
+- **2026**: Two learning analytics conference papers accepted:
+  - Majumdar et al. (T4E 2026): "Leveraging IoT, Robotics and Generative AI to Design an Embodied Peer for the Lab"
+  - Majumdar et al. (ICCE 2026): "Integrating Robots in LA-ReflecT Platform: Designing an Embodied Peer for Electronics Lab"
 - **May 2026**: Continuing as Postdoctoral Researcher at Kumamoto University, focusing on gravitational wave detection with pulsar timing arrays
 - **December 2025 -- April 2026**: Postdoctoral research on computational learner modeling for the miXai learn project at Kumamoto University
-- **2026**: Three new papers accepted:
+- **2026**: Five new papers accepted:
+  - Tahbildar et al. (PRD): "The Indian Pulsar Timing Array Data Release 2: III. Search for a Stochastic Gravitational Wave Background"
+  - Jose et al. (JHEAP): "Study of pulse jitter characteristics of PSR J1744-1134: Towards high precision pulsar timing with InPTA"
   - Susobhanan et al. (MNRAS): "Revisiting wideband pulsar timing measurements"
   - Chowdhury et al. (JHEAP): "Effects of Coronal Mass Ejection on PSR J1022+1001 and Possible Mode Change of PSR J2145-0750 in the InPTA DR2"
   - Nobleson et al. (JHEAP): "The Indian Pulsar Timing Array Data Release 2: II. Customised Single-Pulsar Noise Analysis and Noise Budget"
-- **2026**: Two papers under review on gravitational wave detection and pulsar timing analysis
+- **2026**: Two papers under review on pulsar timing analysis (PSR J1713+0747 profile reconstruction; optimal subbanding for narrowband timing)
 
 ## Contact Information
 

@@ -16,17 +16,33 @@
       <button class="filter-btn" data-filter="chapter">Book Chapters</button>
     </div>
     
+    {% assign astro_papers = sorted_papers | where_exp: "p", "p.field != 'learning-analytics'" %}
+    {% assign la_papers = sorted_papers | where: "field", "learning-analytics" %}
+    {% assign fields = "astrophysics,learning-analytics" | split: "," %}
+
+    {% for field in fields %}
+    {% if field == "learning-analytics" %}
+      {% assign group_papers = la_papers %}
+      {% assign field_label = "Learning Analytics" %}
+    {% else %}
+      {% assign group_papers = astro_papers %}
+      {% assign field_label = "Astrophysics" %}
+    {% endif %}
+    {% if group_papers.size > 0 %}
+    <section class="papers-field-section" id="{{ field }}">
+    <h3 class="papers-field-heading">{{ field_label }}</h3>
     <div class="papers-list">
-      {% for paper in sorted_papers %}
+      {% for paper in group_papers %}
+        {% assign pid = paper.id | slugify %}
         <div class="paper-item" data-type="{{ paper.type | default: 'other' }}">
           <div class="paper-header">
-            <h3 class="paper-title">
+            <h4 class="paper-title">
               {% if paper.url %}
                 <a href="{{ paper.url | relative_url }}">{{ paper.title }}</a>
               {% else %}
                 {{ paper.title }}
               {% endif %}
-            </h3>
+            </h4>
             
             <div class="paper-badges">
               {% if paper.type == 'journal' %}
@@ -77,10 +93,10 @@
           
           <div class="paper-abstract">
             {% if paper.abstract %}
-              <button class="abstract-toggle" data-target="abstract-{{ forloop.index }}">
+              <button class="abstract-toggle" data-target="abstract-{{ pid }}">
                 Show Abstract <i class="fas fa-chevron-down"></i>
               </button>
-              <div class="abstract-content" id="abstract-{{ forloop.index }}">
+              <div class="abstract-content" id="abstract-{{ pid }}">
                 {{ paper.abstract | markdownify }}
               </div>
             {% endif %}
@@ -138,19 +154,19 @@
             {% endif %}
             
             {% if paper.bibtex %}
-              <button class="paper-link bibtex-toggle" data-target="bibtex-{{ forloop.index }}">
+              <button class="paper-link bibtex-toggle" data-target="bibtex-{{ pid }}">
                 <i class="fas fa-quote-right"></i> BibTeX
               </button>
-              <div class="bibtex-content" id="bibtex-{{ forloop.index }}">
+              <div class="bibtex-content" id="bibtex-{{ pid }}">
                 <pre>{{ paper.bibtex }}</pre>
               </div>
             {% endif %}
             
             {% if paper.citation %}
-              <button class="paper-link citation-toggle" data-target="citation-{{ forloop.index }}">
+              <button class="paper-link citation-toggle" data-target="citation-{{ pid }}">
                 <i class="fas fa-quote-left"></i> Citation
               </button>
-              <div class="citation-content" id="citation-{{ forloop.index }}">
+              <div class="citation-content" id="citation-{{ pid }}">
                 {{ paper.citation }}
               </div>
             {% endif %}
@@ -158,6 +174,9 @@
         </div>
       {% endfor %}
     </div>
+    </section>
+    {% endif %}
+    {% endfor %}
     
     <div class="papers-stats">
       <p>

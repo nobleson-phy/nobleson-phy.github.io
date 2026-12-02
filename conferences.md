@@ -6,10 +6,27 @@ permalink: /conferences/
 
 ## Conferences Attended
 
+### 2026
+- **SKA-Japan Conference 2026**
+  NAOJ, Tokyo, November 30 -- December 1, 2026
+  *Role: Poster Presenter*
+  *Poster: "Heliospheric Tomography from Pulsar Dispersion Measures in the SKA Era"*
+
+- **SKA-Japan Conference 2026**
+  Nagoya University, Nagoya
+  *Role: Poster Presenter*
+  *Poster: "The Indian Pulsar Timing Array: DR2 Noise Analysis"*
+
 ### 2025
 - **International Pulsar Timing Array (IPTA) 2025**
   *Role: Presenter*
   *Presentation: "The Indian Pulsar Timing Array Data Release 2: II. Noise Analysis"*
+
+### 2024
+- **SKA-Japan Conference 2024**
+  NAOJ, Tokyo
+  *Role: Poster Presenter*
+  *Poster: "The Indian Pulsar Timing Array: DR2"*
 
 ### 2022
 - **32nd Meeting of the Indian Association for General Relativity and Gravitation (IAGRG32) 2022**
